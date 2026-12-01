@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#102e35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8df7ec" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="240" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="url(#background)"/>
+    <path d="M563 0H960V240H460Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#5eead4" stroke-width="2" stroke-linejoin="round">
+      <path d="M960 30H814L779 65H694L646 113H577" opacity=".52"/>
+      <path d="M960 209H796L745 158H704L680 182H599" opacity=".45"/>
+      <path d="M960 63H849L805 107H737L696 148H644" opacity=".25"/>
+      <path d="M960 180H822L789 147" opacity=".25"/>
+    </g>
+    <g fill="#5eead4">
+      <circle cx="577" cy="113" r="5"/>
+      <circle cx="599" cy="182" r="5"/>
+      <circle cx="644" cy="148" r="3" opacity=".65"/>
+      <circle cx="789" cy="147" r="3" opacity=".65"/>
+    </g>
+    <rect x="48" y="66" width="50" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="48" y="144" fill="#f0fdfa" font-family="Consolas, 'Liberation Mono', monospace" font-size="64" font-weight="700" letter-spacing="-2">gabriell-e</text>
+    <path d="M49 178H384" stroke="#5eead4" stroke-opacity=".35"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="239" rx="21.5" fill="none" stroke="#2a5459"/>
+</svg>
