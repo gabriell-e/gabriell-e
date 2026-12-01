@@ -43,4 +43,4 @@ Proyecto de clasificación supervisada sobre 5.000 registros de pacientes, con u
 
 ---
 
-Estoy abierto a pasantías y oportunidades de primer empleo en desarrollo de software o IA aplicada.
+Estoy abierto a pasantías y oportunidades en desarrollo de software o IA aplicada.
