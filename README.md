@@ -2,6 +2,10 @@
 
 # Rolando Gabriel León Fariña
 
+**Application Support · Junior QA · SQL**
+
+I’m a Computer Systems Engineering student at Universidad del Norte in Paraguay. I troubleshoot point-of-sale issues in a customer-facing role and built a retail POS used in production. My projects show how I test sales and inventory workflows, verify backup and recovery, and document software releases. I’m looking for remote junior roles in application support or software QA.
+
 **Backend · Desarrollo full-stack · IA aplicada**
 
 Estudio Ingeniería Informática en UniNorte, Paraguay. Construyo herramientas para tareas concretas, desde gestionar ventas e inventario hasta seguir hábitos y automatizar conversaciones.
